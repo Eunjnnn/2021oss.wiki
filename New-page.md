@@ -10,6 +10,10 @@ wiki page test
 1. 1번 항목
 2. 2번 항목
 
+`printf("hello world");`
+
+printf("hello world");
+
 #### 네번째 단계
 
 ### 세번째 단계
